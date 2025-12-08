@@ -2,13 +2,13 @@
 
 ## Overview
 
-This document describes the complete user journey of Maya, a student seller, from account creation through a successful transaction with a buyer. The journey demonstrates all major features of the CampusCloset platform.
+This document describes the complete user journey of Maya, a student seller, from account creation through a successful transaction with a buyer. The journey demonstrates all major features of the SwapIt platform.
 
 ## Journey Narrative
 
 ### 1. Account Creation & Verification
 
-Maya, a sophomore student, discovers CampusCloset through a campus bulletin board. She wants to sell a vintage dress she no longer wears. She visits the platform and is greeted by the clean, modern feed showing active listings from other students. Intrigued, she clicks the "Sign Up" button.
+Maya, a sophomore student, discovers SwapIt through a campus bulletin board. She wants to sell a vintage dress she no longer wears. She visits the platform and is greeted by the clean, modern feed showing active listings from other students. Intrigued, she clicks the "Sign Up" button.
 
 On the Sign Up page, Maya enters her university email address (`maya.student@university.edu`). The system validates her email format and sends a verification token. Maya receives the token via email (or sees it displayed if in development mode) and proceeds to the verification page.
 
@@ -28,7 +28,7 @@ After previewing her photos and reviewing all information, Maya clicks "Create L
 ### 3. Browsing and Discovering Items
 
 While her listing is live, Maya decides to browse the platform to see what else is available. She navigates back to the feed and notices several interesting items. She uses the filter bar to:
-- Select "Clothing" from the tag filter
+- Select "Tops" from the tag filter
 - Set price range slider to $0-$20 to find affordable items
 
 The feed updates instantly, showing only clothing items within her price range. She spots a winter coat listed for $15 (minimum ask) with no bids yet. The listing card shows a nice photo, tags, and seller information. She clicks on it to view details.
@@ -53,7 +53,7 @@ Meanwhile, the coat's seller (Alex) receives a notification about Maya's bid. Al
 
 ### 6. Starting a Conversation
 
-Back on Maya's end, she checks the coat listing again and sees it's now marked as "Sold". Excited, she clicks the "Start Conversation" button on the listing page. The system creates a messaging thread between Maya and Alex, and she's redirected to the messaging view.
+Excited, she clicks the "Start Conversation" button on the listing page. The system creates a messaging thread between Maya and Alex for this particular listing, and she's redirected to the messaging view.
 
 ### 7. Arranging Pickup via Messaging
 
@@ -72,16 +72,15 @@ They exchange a few more messages to finalize details. The conversation appears 
 
 ### 8. Completing the Transaction
 
-After the successful pickup meeting, Alex returns to the messaging thread and clicks "Mark Pickup Complete". A confirmation dialog appears, and after confirming, the thread shows a "Complete" badge. Both Maya and Alex now see this badge on their conversation list, indicating successful transaction completion.
+Maya goes to Alex's room on campus to buy her new winter coat and returns happy and satisfied with her new purchase! She excitedly waits to see who will buy her dress. 
 
-### 9. Viewing Transaction History
+### 9. Viewing Her Profile 
 
 Maya navigates to her profile page (`/profile/maya_userId`). She sees:
 - Her avatar with her username initial
 - Her display name and email
 - A "Listings" section showing:
   - Her dress listing still marked as "Active" (green badge)
-  - A record of her bid on Alex's coat (which appears in her activity)
 
 When she views Alex's profile (`/profile/alex_userId`), she can see Alex's other listings and transaction history, building trust through transparency.
 
@@ -94,16 +93,6 @@ Over time, Maya becomes an active user:
 - She filters the feed regularly to find items in her budget
 - Her profile shows a growing list of successful transactions
 
-## Key Features Demonstrated
-
-1. **Verified Accounts:** Email-based verification ensures authentic student users
-2. **Rich Listings:** Multiple photos, tags, and descriptions create engaging listings
-3. **Smart Filtering:** Tag and price filters help users find exactly what they want
-4. **Bidding System:** Transparent bid logs and clear status updates
-5. **Integrated Messaging:** Seamless conversation flow tied to listings
-6. **Status Management:** Clear visual indicators (Active/Sold/Withdrawn)
-7. **Profile Transparency:** Users can view seller history and listings
-8. **Transaction Completion:** Marked pickup ensures transaction closure
 
 ## User Experience Highlights
 
