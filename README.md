@@ -6,7 +6,7 @@ Vue.js 3 frontend for SwapIt campus marketplace.
 
 ---
 
-## Assignment 4b and 4c Deliverables 
+## Journal and Video Journey from user's POV 
 
 - [User Journey](user-journey.md)
 - [Visual Design Study](visual-design-study.md)
